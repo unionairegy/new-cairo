@@ -875,6 +875,142 @@
     .area-dot { width:6px; height:6px; border-radius:50%; background:#059669; flex-shrink:0; }
     .coverage-section .coverage-note { border-top:1px solid #d1e8dc; padding-top:14px; font-size:.84rem; }
     @media(max-width:480px) { .coverage-section .areas-list { gap:8px; } .coverage-section .areas-list li { font-size:.8rem; padding:7px 11px; } }
+
+    /* Kiriazi customer reviews — two fixed, responsive rows */
+    .kr-customer-reviews {
+      padding: 3.5rem 1rem;
+      background: #f1f5f9;
+      border-top: 1px solid #e2e8f0;
+      scroll-margin-top: 100px;
+    }
+    .kr-customer-reviews .kr-review-inner {
+      max-width: 72rem;
+      margin: 0 auto;
+    }
+    .kr-customer-reviews .kr-review-header {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    .kr-customer-reviews .kr-review-header h2 {
+      color: #0f172a;
+      font-size: clamp(1.35rem, 3vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.4;
+    }
+    .kr-customer-reviews .kr-review-summary {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1rem 1.25rem;
+      border-radius: 16px;
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      margin-bottom: 1.25rem;
+    }
+    .kr-customer-reviews .kr-review-score {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: .65rem;
+    }
+    .kr-customer-reviews .kr-review-score strong {
+      font-size: 1.75rem;
+      font-weight: 900;
+      line-height: 1;
+      color: #0f172a;
+    }
+    .kr-customer-reviews .kr-review-stars {
+      color: #a15c00;
+      font-size: 1.15rem;
+      line-height: 1.4;
+      letter-spacing: 1px;
+      white-space: nowrap;
+    }
+    .kr-customer-reviews .kr-review-caption {
+      color: #64748b;
+      font-size: .82rem;
+      font-weight: 600;
+    }
+    .kr-customer-reviews .kr-review-map-link {
+      color: #047857;
+      font-size: .9rem;
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    .kr-customer-reviews .kr-review-map-link:focus-visible {
+      outline: 3px solid #059669;
+      outline-offset: 4px;
+    }
+    .kr-customer-reviews .kr-review-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: stretch;
+      gap: 1rem;
+    }
+    .kr-customer-reviews .kr-review-card {
+      box-sizing: border-box;
+      flex: 0 0 calc((100% - 2rem) / 3);
+      min-width: 0;
+      min-height: 180px;
+      padding: 1.25rem;
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(15,23,42,.05);
+      display: flex;
+      flex-direction: column;
+      gap: .65rem;
+    }
+    .kr-customer-reviews .kr-review-person {
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+      min-width: 0;
+    }
+    .kr-customer-reviews .kr-review-avatar {
+      display: grid;
+      place-items: center;
+      flex: 0 0 44px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #d1fae5;
+      color: #047857;
+      font-size: .85rem;
+      font-weight: 800;
+    }
+    .kr-customer-reviews .kr-review-person strong {
+      color: #0f172a;
+      font-size: 1rem;
+      font-weight: 800;
+      overflow-wrap: anywhere;
+    }
+    .kr-customer-reviews .kr-review-text {
+      margin: 0;
+      color: #334155;
+      font-size: .95rem;
+      line-height: 1.85;
+      overflow-wrap: anywhere;
+    }
+    .kr-customer-reviews .kr-review-footer {
+      text-align: center;
+      margin-top: 1.25rem;
+    }
+    @media (max-width: 900px) {
+      .kr-customer-reviews .kr-review-card {
+        flex-basis: calc((100% - 1rem) / 2);
+      }
+    }
+    @media (max-width: 600px) {
+      .kr-customer-reviews { padding: 2rem 1rem; }
+      .kr-customer-reviews .kr-review-card { flex-basis: 100%; }
+      .kr-customer-reviews .kr-review-summary { padding: .9rem; }
+    }
+
   </style>
 </head>
 <body>
@@ -999,6 +1135,82 @@
       </div>
       <p class="table-note"><strong>تنبيه:</strong> الأعراض المذكورة ليست أكواد أعطال رسمية موحدة لكل موديلات كريازي؛ وقد تختلف الأسباب حسب رقم الموديل وسنة التصنيع. لا تفك الجهاز أو تتعامل مع دوائر الغاز والكهرباء بنفسك، ويُحدد السبب النهائي بعد الفحص.</p>
     </section>
+
+
+  <!-- Customer Reviews — public Google Maps review excerpts -->
+  <section id="customer-reviews-section" class="kr-customer-reviews" aria-labelledby="kr-review-title">
+    <div class="kr-review-inner">
+      <div class="kr-review-header">
+        <h2 id="kr-review-title">تقييمات وآراء عملاء مركز صيانة كريازي</h2>
+      </div>
+      <div class="kr-review-summary">
+        <div class="kr-review-score">
+          <strong dir="ltr">5.0</strong>
+          <span class="kr-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</span>
+          <span class="kr-review-caption">من 7 مراجعات على خرائط Google</span>
+        </div>
+        <a class="kr-review-map-link" href="https://maps.app.goo.gl/SYsLrW7M3C8KRMF9A" target="_blank" rel="noopener noreferrer">عرض جميع المراجعات على Google ←</a>
+      </div>
+      <div class="kr-review-grid" aria-label="مراجعات عملاء مركز صيانة كريازي">
+        <article class="kr-review-card">
+          <div class="kr-review-person">
+            <span class="kr-review-avatar" aria-hidden="true" dir="ltr">MS</span>
+            <div>
+              <strong dir="auto">Mohamed Saeed</strong>
+              <p class="kr-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="kr-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="kr-review-text">… قمه الاحترام والاخلاق …</p>
+        </article>
+        <article class="kr-review-card">
+          <div class="kr-review-person">
+            <span class="kr-review-avatar" aria-hidden="true" dir="ltr">MF</span>
+            <div>
+              <strong dir="auto">Mohamed Fouad</strong>
+              <p class="kr-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="kr-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="kr-review-text">… مواعيد مظبوطه وطاقم زو خبره جيده …</p>
+        </article>
+        <article class="kr-review-card">
+          <div class="kr-review-person">
+            <span class="kr-review-avatar" aria-hidden="true" dir="ltr">K</span>
+            <div>
+              <strong dir="auto">karem</strong>
+              <p class="kr-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="kr-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="kr-review-text">… صيانة الغسالة كانت هايلة …</p>
+        </article>
+        <article class="kr-review-card">
+          <div class="kr-review-person">
+            <span class="kr-review-avatar" aria-hidden="true" dir="ltr">م ع</span>
+            <div>
+              <strong dir="auto">محمود عواض</strong>
+              <p class="kr-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="kr-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="kr-review-text">مركز صيانه فوق الممتاز …</p>
+        </article>
+        <article class="kr-review-card">
+          <div class="kr-review-person">
+            <span class="kr-review-avatar" aria-hidden="true" dir="ltr">OF</span>
+            <div>
+              <strong dir="auto">omar fouad</strong>
+              <p class="kr-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="kr-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="kr-review-text">صيانه كريازي محترمه فنيين محترمين</p>
+        </article>
+      </div>
+      <p class="kr-review-footer kr-review-caption">5 مقتطفات من المراجعات المتاحة • تم الاطلاع في 22 ديسمبر 2026</p>
+    </div>
+  </section>
 
     <aside class="safety-advice" aria-labelledby="safety-advice-title">
       <h3 id="safety-advice-title">تنبيهات ونصائح عامة قبل طلب الصيانة</h3>
@@ -1234,3 +1446,6 @@
   </footer>
 </body>
 </html>
+
+
+
